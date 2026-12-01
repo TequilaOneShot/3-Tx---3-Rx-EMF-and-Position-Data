@@ -39,7 +39,7 @@ Processed data files are created by calibTx.ipynb.
 | Tx3 | -170.76 | 354.24 | 99.33 | 0 | 15 | 30 |
 
 - Tx radius: 50 (mm)
-- Rx initial orientation (normal vectors):\
+- Rx initial orientation (normal vectors):
 
 | | norm_vec w.r.t system |
 | --- | --- |
@@ -47,8 +47,7 @@ Processed data files are created by calibTx.ipynb.
 | Rx2 | \[0, 0, 1\] |
 | Rx3 | \[1, 0, 0\] |
 
-**Robot-mounting offset angles**
-\[roll_os, pitch_os, yaw_os\] = \[-178.58, -1.11, 68.01\] (deg)
+- **Robot-mounting offset angles**: \[roll_os, pitch_os, yaw_os\] = \[-178.58, -1.11, 68.01\] (deg)
 - Real system: ![alt text](images/hardware.jpg)
     - Red dot: system origin
     - Green dots: Tx centers
@@ -63,13 +62,13 @@ Processed data files are created by calibTx.ipynb.
 
 ## 4. Other details
 - Trajectories:
-    - Cylindrical:\
+    - **Cylindrical**:\
     ![alt text](images/cyl_traj.png)
     ![alt text](images/cyl_stability.png)
-    - Conical:\
+    - **Conical**:\
     ![alt text](images/cone_traj.png)
     ![alt text](images/cone_stability.png)
-    - Grid:\
+    - **Grid**:\
     ![alt text](images/grid_traj.png)
     ![alt text](images/grid_stability.png)\
 **Note:** The first point in each trajectory always has the highest STD due to robot movement.
@@ -88,4 +87,4 @@ Processed data files are created by calibTx.ipynb.
 | Tx2 |  73.02 | -41.67 | -4.68 |   1.52 | -37.47 | -30.00 |
 | Tx3 | -68.68 | -39.61 |  6.25 | -11.23 |  11.18 |  30.00 |
 
-    - Radius: 49.6 (mm)
+Radius: 49.6 (mm)

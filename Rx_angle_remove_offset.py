@@ -86,9 +86,9 @@ def get_true_relative_tilt(ex_curr, ey_curr, ez_curr, ex_init, ey_init, ez_init)
 
 # INPUT: ori_in = data[:, 12:15] (from .csv file)
 ori_in = np.zeros((10, 3)) # dummy array, replace with actual correct data array
-EX_INIT = 179.91
-EY_INIT = 0.01
-EZ_INIT = 66.28
+EX_INIT = -178.58
+EY_INIT = -1.11
+EZ_INIT = 68.01
 
 # Fixed input processing for array formats so it properly replaces the 'ori' dimensions (for use with calibration, training...)
 ori_out = np.array(get_true_relative_tilt(
@@ -99,9 +99,9 @@ ori_out = np.array(get_true_relative_tilt(
 # For function testing:
 if __name__ == "__main__":
     # Angles read back from the robot pendant photo
-    ex_robot = 170.75
-    ey_robot = -4.01
-    ez_robot = 66.54
+    ex_robot = -169.300
+    ey_robot = 2.640
+    ez_robot = 68.140
     
     true_ex, true_ey, true_ez = get_true_relative_tilt( # remove np.array as only 1 row of angles is needed)
         ex_robot, ey_robot, ez_robot, 
